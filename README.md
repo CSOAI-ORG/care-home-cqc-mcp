@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/care-home-cqc-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/care-home-cqc-mcp.html)
 
 # Care Home Cqc MCP
 mcp-name: io.github.CSOAI-ORG/care-home-cqc-mcp
@@ -80,8 +79,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 MIT © MEOK AI Labs
-
-
 
 ## Configuration
 
